@@ -1,6 +1,6 @@
 # SOBRE
 **Download**
-Clica aqui para baixar a ultima versao: https://github.com/teu-usuario/teu-repositorio/releases/latest
+Clica aqui para baixar a ultima versao: [https://github.com/teu-usuario/teu-repositorio/releases/latest](https://github.com/YkaeStudios/organizador/tree/main)
 
 **Como usar**
 Faz download do arquivo .exe (ou extrai o .zip se estiver compactado).
